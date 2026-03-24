@@ -1,0 +1,112 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+}
+
+h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #94a3b8;
+}
+
+textarea, select, input[type="text"] {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    width: 100%;
+    resize: vertical;
+}
+
+textarea:focus, select:focus, input:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+.file-btn {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    flex: 1;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.btn-primary { background-color: #38bdf8; color: #0f172a; }
+.btn-primary:hover { background-color: #0284c7; color: white; }
+
+.btn-secondary { background-color: #f59e0b; color: #0f172a; }
+.btn-secondary:hover { background-color: #d97706; color: white; }
+
+.btn-success {
+    background-color: #10b981;
+    color: #0f172a;
+    margin-top: 10px;
+    width: 100%;
+}
+.btn-success:hover { background-color: #059669; color: white; }
+
+.result-group { margin-top: 25px; }
+#outputText { background-color: #334155; }

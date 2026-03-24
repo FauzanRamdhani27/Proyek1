@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Kriptografi Block Cipher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🛡️ Custom Block Cipher</h2>
+        <p class="subtitle">Mode: ECB & CBC | Fungsi: XOR, Shift, Transposisi</p>
+        
+        <div class="input-group">
+            <label for="inputText">Data Input:</label>
+            <textarea id="inputText" rows="3" placeholder="Ketik teks di sini atau unggah file .txt..."></textarea>
+            <input type="file" id="fileInput" accept=".txt" class="file-btn">
+        </div>
+
+        <div class="input-group">
+            <label for="keyInput">Kunci Rahasia (Key):</label>
+            <input type="text" id="keyInput" placeholder="Minimal 8 karakter (contoh: masfauzan)" maxlength="16">
+        </div>
+
+        <div class="input-group">
+            <label for="modeType">Mode Operasi:</label>
+            <select id="modeType">
+                 <option value="ecb">ECB (Electronic Codebook)</option>
+                <option value="cbc" selected>CBC (Cipher Block Chaining)</option>
+            </select>
+        </div>
+
+        <div class="button-group">
+            <button id="encryptBtn" class="btn-primary">🔒 Enkripsi</button>
+            <button id="decryptBtn" class="btn-secondary">🔓 Dekripsi</button>
+        </div>
+
+        <div class="input-group result-group">
+            <label for="outputText">Hasil Output:</label>
+            <textarea id="outputText" rows="4" readonly placeholder="Hasil pemrosesan akan muncul di sini..."></textarea>
+            <button id="downloadBtn" class="btn-success">💾 Unduh Hasil (.txt)</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
